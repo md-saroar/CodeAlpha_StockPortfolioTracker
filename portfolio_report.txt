@@ -1,0 +1,15 @@
+STOCK PORTFOLIO REPORT
+
+
+AAPL
+Price: $180.5
+Quantity: 5
+Investment: $902.5
+
+GOOGL
+Price: $140.25
+Quantity: 4
+Investment: $561.0
+
+-----------------------
+Total Investment = $1463.5
